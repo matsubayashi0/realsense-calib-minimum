@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b6e33a98eaf06a41a9d62d67905aa88, type: 3}
+  m_Name: CameraPositionCannes
+  m_EditorClassIdentifier: 
+  cameras:
+  - serialNumber: 806312060467
+    position: {x: -2.1353774, y: 3.996018, z: -0.17643952}
+    rotation: {x: 0.22554374, y: 0.67693365, z: -0.21010286, w: 0.6683918}
+    imageWidth: 640
+    imageHeight: 360
+    preset: Realsense/cameraPreset/preset.json
+  - serialNumber: 806312060440
+    position: {x: 1.2346495, y: 0.21935, z: -1.6249101}
+    rotation: {x: -0.46176758, y: -0.00086438394, z: -0.00057649973, w: 0.8870004}
+    imageWidth: 640
+    imageHeight: 360
+    preset: Realsense/cameraPreset/preset.json
+  - serialNumber: 751412060111
+    position: {x: 3.972032, y: 3.94402, z: -0.13846}
+    rotation: {x: 0.6836698, y: 0.19575785, z: -0.6772753, w: 0.18860713}
+    imageWidth: 640
+    imageHeight: 360
+    preset: Realsense/cameraPreset/preset.json
+  - serialNumber: 821312061153
+    position: {x: 1.1889498, y: 0.22086, z: 1.5611}
+    rotation: {x: 0.8787738, y: 0.012226077, z: -0.002496361, w: -0.4770754}
+    imageWidth: 640
+    imageHeight: 360
+    preset: Realsense/cameraPreset/preset.json
